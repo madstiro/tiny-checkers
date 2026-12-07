@@ -111,7 +111,7 @@ def C(B,W,K,s,q,g):
   return B0
  v=G(B,W,K,s)
  if len(v)==1:return v[0]
- o=list(v);b=o[0]
+ o=sorted(v,key=lambda m:-m[2]);b=o[0]
  for d in range(1,65):
   D[0]=0;A[0]=0;a=-100001;r=[]
   for mv in o:
